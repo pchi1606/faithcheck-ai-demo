@@ -1,2 +1,2 @@
 streamlit
-faithcheck-ai[nli]==0.1.0
+faithcheck-ai[nli]==0.1.2
